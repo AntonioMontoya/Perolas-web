@@ -2,7 +2,7 @@
 
 Juego de cocina para el móvil. Se abre en el navegador, sin instalar nada:
 
-**https://antoniomontoya.github.io/entre-galones-y-perolas/**
+**https://antoniomontoya.github.io/Perolas-web/**
 
 - Pon el móvil tumbado y pulsa «Tocar para jugar».
 - Joystick a la izquierda, un solo botón a la derecha.
